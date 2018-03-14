@@ -20,7 +20,7 @@ If the selected professional fails to fulfill the client’s criteria while work
 
 The portal charges a fee in the form of 20 percent commission on the amount that the employers pay as a bounty to the recommenders. There is no other monthly or annual amount that the client has to pay after hiring talent using the portal. Plus, there are no fees involved for transferring the US dollars into Bitcoins and vice-versa.
 
-This system is much better and trustworthy compared to simple referrals because the crowd here recommends the talent with their vouch payments. And, recommenders do not wish to lose their money with wrong bets, so, employers can feel assured about the qualities of the recommended professionals. Coinvet allows you to get the maximum benefit out of the **** as many freelancers use this portal to find work on a daily as well as monthly basis.
+This system is much better and trustworthy compared to simple referrals because the crowd here recommends the talent with their vouch payments. And, recommenders do not wish to lose their money with wrong bets, so, employers can feel assured about the qualities of the recommended professionals. Coinvet allows you to get the maximum benefit out of the **[gig economy](https://coinvet.com/)** as many freelancers use this portal to find work on a daily as well as monthly basis.
 
 No matter whatever kind of project you have, Coinvet can offer a large pool of talent. From legal projects, web development, home renovation, to day-to-day office executive jobs, you can easily find the best talent for your jobs and that too without putting pressure on your wallet.
 
